@@ -40,12 +40,12 @@ function ParticleGlobe({ radius = 1.6 }) {
             itemSize={3}
           />
         </bufferGeometry>
-        <pointsMaterial 
-          size={0.025} 
-          color="#c6a87c" 
-          transparent 
+        <pointsMaterial
+          size={0.025}
+          color="#c6a87c"
+          transparent
           opacity={0.8}
-          sizeAttenuation={true} 
+          sizeAttenuation={true}
         />
       </points>
       <Sphere args={[radius - 0.02, 32, 32]}>
@@ -130,13 +130,13 @@ function Flight({ radius, speed, rotation, color = "#ffffff" }) {
 
 export default function Hero3DModel() {
   return (
-    <div className="relative h-[380px] sm:h-[420px] md:h-[480px] w-full max-w-[560px] cursor-grab active:cursor-grabbing">
+    <div className="relative h-[240px] xs:h-[290px] sm:h-[380px] md:h-[480px] w-full max-w-[560px] cursor-grab active:cursor-grabbing mx-auto">
       <Canvas camera={{ position: [0, 1.5, 7.5], fov: 45 }}>
         <fog attach="fog" args={['#050914', 5, 15]} />
         <ambientLight intensity={1.5} />
         <directionalLight position={[10, 10, 5]} intensity={2} />
         <directionalLight position={[-10, -5, -5]} intensity={1} color="#c6a87c" />
-        
+
         <Float speed={1.5} rotationIntensity={0.15} floatIntensity={0.3}>
           <ParticleGlobe radius={1.4} />
           {/* Airplanes fly tight to the globe surface so they never leave the frame or get cut off */}
@@ -146,20 +146,20 @@ export default function Hero3DModel() {
           <Flight radius={2.0} speed={-0.4} rotation={[-Math.PI / 4, 0, 0]} color="#c6a87c" />
         </Float>
 
-        <OrbitControls 
-          enableZoom={false} 
+        <OrbitControls
+          enableZoom={false}
           enablePan={false}
-          autoRotate 
-          autoRotateSpeed={0.5} 
+          autoRotate
+          autoRotateSpeed={0.5}
         />
 
         {/* Cinematic Post-Processing */}
         <EffectComposer disableNormalPass>
-          <Bloom 
-            luminanceThreshold={0.2} 
-            mipmapBlur 
-            intensity={1.2} 
-            luminanceSmoothing={0.9} 
+          <Bloom
+            luminanceThreshold={0.2}
+            mipmapBlur
+            intensity={1.2}
+            luminanceSmoothing={0.9}
           />
         </EffectComposer>
       </Canvas>

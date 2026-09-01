@@ -1,58 +1,76 @@
-import { useEffect, useState } from 'react'
-import { ArrowRight, CheckCircle2, ShieldCheck, Users, BriefcaseBusiness } from 'lucide-react'
+import { ArrowRight, ShieldCheck, Users, BriefcaseBusiness, Award, CheckCircle2 } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import Button from '../common/Button'
 import Hero3DModel from './Hero3DModel'
 
-const trustPoints = [
-  { icon: Users, label: 'Experienced Consultants' },
-  { icon: ShieldCheck, label: 'Transparent Process' },
-  { icon: BriefcaseBusiness, label: 'Personalized Guidance' },
-  { icon: CheckCircle2, label: 'High Client Satisfaction' },
+const trustHighlights = [
+  { icon: Award, label: '98.6% Visa Success' },
+  { icon: Users, label: '5,000+ Profiles Assisted' },
+  { icon: ShieldCheck, label: '100% Transparent Filing' },
+  { icon: BriefcaseBusiness, label: 'Certified Consultants' },
 ]
-
 
 export default function Hero() {
   return (
-    <section className="relative overflow-hidden pt-4">
-      <div className="ambient-orb orb-one" />
-      <div className="ambient-orb orb-two" />
-      <div className="ambient-line" />
+    <section className="relative overflow-hidden pt-2 sm:pt-4">
+      {/* Background Orbs */}
+      <div className="ambient-orb orb-one opacity-60 sm:opacity-100" />
+      <div className="ambient-orb orb-two opacity-60 sm:opacity-100" />
 
-      <div className="relative mx-auto max-w-[1440px] px-4 pb-16 pt-14 sm:px-6 lg:px-8 lg:pb-20 lg:pt-16">
-        <div className="grid items-center gap-8 lg:grid-cols-[1.12fr_0.88fr]">
-          <div data-reveal className="flex flex-col justify-center">
-            <div className="mb-6 inline-flex w-fit items-center gap-2 rounded-full border border-[#c6a87c]/40 bg-[#fffaf0] px-3 py-1.5 text-[10px] font-bold uppercase tracking-[0.22em] text-[#8b6f3c] shadow-sm ring-1 ring-[#c6a87c]/30">
-              <span className="h-2 w-2 rounded-full bg-[#c6a87c]" />
-              Trusted immigration support
+      <div className="relative mx-auto max-w-[1440px] px-4 pb-8 pt-4 sm:px-6 sm:pb-16 sm:pt-12 lg:px-8 lg:pb-20 lg:pt-16">
+        <div className="grid items-center gap-6 sm:gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:gap-12">
+          {/* Left Column Content */}
+          <div data-reveal className="flex flex-col justify-center text-left">
+            {/* Pill Badge */}
+            <div className="mb-4 sm:mb-6 inline-flex w-fit items-center gap-2 rounded-full border border-[#ffbf00] bg-[#fffdf0] px-3 py-1 sm:px-4 sm:py-2 text-[10px] sm:text-xs font-bold uppercase tracking-[0.14em] sm:tracking-[0.16em] text-[#0f172a] shadow-[0_2px_10px_rgba(255,191,0,0.2)]">
+              <span className="h-1.5 w-1.5 sm:h-2 sm:w-2 rounded-full bg-[#ffbf00] shadow-[0_0_8px_#ffbf00] animate-pulse" />
+              Trusted Immigration Support
             </div>
 
-            <h1 className="display-heading max-w-[760px] text-[clamp(4rem,7vw,8.8rem)] font-black leading-[0.8] tracking-[-0.08em] text-[#0b132b]">
-              Your Journey Abroad Starts With the Right Guidance
+            {/* Main Headline */}
+            <h1 className="font-heading max-w-[780px] text-[1.75rem] xs:text-3xl sm:text-5xl lg:text-6xl xl:text-[4.25rem] font-extrabold leading-[1.18] sm:leading-[1.12] tracking-[-0.03em] text-[#0b132b] break-words">
+              Your Journey Abroad Starts With the{' '}
+              <span className="font-serif-accent italic font-medium text-[#0ea5e9] inline-block">
+                Right Guidance
+              </span>
             </h1>
 
-            <p className="mt-6 max-w-xl text-[1.05rem] leading-8 text-slate-600 md:text-lg">
-              Professional visa and immigration assistance for study, work, visit, and family visas with a premium, transparent process built around your goals.
+            {/* Description */}
+            <p className="mt-3 sm:mt-6 max-w-xl text-sm sm:text-base md:text-lg leading-relaxed text-slate-600 font-normal">
+              Professional visa and immigration assistance for study, work, visit, and family visas with a transparent, personalized process built around your goals.
             </p>
 
-            <div className="mt-8 flex flex-col gap-4 sm:flex-row">
-              <Link to="/services" className="group">
-                <Button size="lg" className="group-hover:translate-y-[-2px]">
+            {/* CTA Buttons - Full width on mobile, inline on tablet/desktop */}
+            <div className="mt-7 sm:mt-9 flex flex-col gap-3.5 sm:flex-row sm:items-center">
+              <Link to="/services" className="w-full sm:w-auto group">
+                <Button size="lg" className="w-full sm:w-auto justify-center group-hover:translate-y-[-2px]">
                   Explore Visa Services <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />
                 </Button>
               </Link>
-              <Link to="/consultation" className="group">
-                <Button variant="secondary" size="lg" className="group-hover:translate-y-[-2px]">
+              <Link to="/consultation" className="w-full sm:w-auto group">
+                <Button variant="secondary" size="lg" className="w-full sm:w-auto justify-center group-hover:translate-y-[-2px]">
                   Book a Consultation
                 </Button>
               </Link>
             </div>
 
+            {/* Trust Badges Bar */}
+            <div className="mt-10 pt-6 border-t border-slate-200/70 grid grid-cols-2 gap-3 sm:flex sm:flex-wrap sm:gap-6 text-slate-700">
+              {trustHighlights.map(({ icon: Icon, label }) => (
+                <div key={label} className="flex items-center gap-2 text-xs sm:text-sm font-semibold">
+                  <div className="flex h-6 w-6 items-center justify-center rounded-full bg-sky-100 text-[#0ea5e9] shrink-0">
+                    <Icon className="h-3.5 w-3.5 stroke-[2.5]" />
+                  </div>
+                  <span>{label}</span>
+                </div>
+              ))}
+            </div>
           </div>
 
-          <div data-reveal className="relative flex items-center justify-center">
-            <div className="absolute left-6 top-10 h-28 w-28 rounded-full bg-[#c6a87c]/25 blur-3xl" />
-            <div className="absolute bottom-0 right-4 h-28 w-28 rounded-full bg-[#0b132b]/15 blur-3xl" />
+          {/* Right Column: Interactive 3D Model */}
+          <div data-reveal className="relative flex items-center justify-center w-full">
+            <div className="absolute left-2 top-4 sm:left-6 sm:top-10 h-24 sm:h-32 w-24 sm:w-32 rounded-full bg-[#0ea5e9]/20 blur-3xl pointer-events-none" />
+            <div className="absolute bottom-0 right-2 sm:right-4 h-24 sm:h-32 w-24 sm:w-32 rounded-full bg-[#ffbf00]/20 blur-3xl pointer-events-none" />
 
             <Hero3DModel />
           </div>

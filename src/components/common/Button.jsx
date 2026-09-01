@@ -1,8 +1,9 @@
 const variantStyles = {
-  primary: 'bg-gradient-to-r from-[#c6a87c] to-[#b39362] text-[#0b132b] shadow-[0_12px_30px_rgba(198,168,124,0.3)] hover:shadow-[0_20px_50px_rgba(198,168,124,0.5)] hover:-translate-y-1 hover:scale-[1.03] hover:brightness-110 border border-[#d4af37]/50',
-  secondary: 'bg-[#0b132b] text-[#c6a87c] border border-[#c6a87c]/30 shadow-[0_12px_22px_rgba(11,19,43,0.15)] hover:bg-[#131d3b] hover:-translate-y-1 hover:scale-[1.03] hover:shadow-[0_20px_45px_rgba(11,19,43,0.3)] hover:border-[#c6a87c]/60',
-  ghost: 'bg-transparent text-[#0b132b] hover:bg-[#c6a87c]/15 hover:-translate-y-0.5 hover:scale-[1.02]',
-  outline: 'border border-[#c6a87c]/50 bg-transparent text-[#0b132b] hover:bg-[#c6a87c] hover:text-[#0b132b] hover:-translate-y-1 hover:scale-[1.03] hover:shadow-lg',
+  primary: 'bg-gradient-to-r from-[#0ea5e9] to-[#0284c7] text-white shadow-[0_10px_25px_rgba(14,165,233,0.35)] hover:shadow-[0_16px_35px_rgba(14,165,233,0.5)] hover:-translate-y-0.5 hover:scale-[1.02] border border-sky-400/40',
+  gold: 'bg-gradient-to-r from-[#ffbf00] via-[#f5b800] to-[#e6ab00] text-[#0b132b] font-bold shadow-[0_8px_24px_rgba(255,191,0,0.3)] hover:shadow-[0_12px_32px_rgba(255,191,0,0.48)] hover:-translate-y-0.5 hover:scale-[1.02] border border-[#ffe066]/60',
+  secondary: 'bg-[#0f172a] text-white border border-slate-700 shadow-[0_10px_22px_rgba(15,23,42,0.15)] hover:bg-[#1e293b] hover:-translate-y-0.5 hover:scale-[1.02]',
+  ghost: 'bg-transparent text-[#0f172a] hover:bg-sky-50 hover:text-[#0ea5e9] hover:-translate-y-0.5',
+  outline: 'border border-[#0ea5e9] bg-transparent text-[#0ea5e9] hover:bg-[#0ea5e9] hover:text-white hover:-translate-y-0.5 hover:shadow-lg',
 }
 
 const sizeStyles = {

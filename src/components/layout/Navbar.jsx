@@ -24,30 +24,30 @@ export default function Navbar() {
   }, [])
 
   return (
-    <header className={`sticky top-0 z-40 transition-all duration-300 ${scrolled ? 'pt-3' : 'pt-4'}`}>
-      <div className={`mx-auto max-w-7xl px-4 sm:px-6 lg:px-8`}>
-        <div className={`glass-panel flex items-center justify-between rounded-full px-3 py-2.5 sm:px-5 transition-all duration-300 ${scrolled ? 'shadow-[0_18px_45px_rgba(15,23,42,0.08)]' : ''}`}>
+    <header className={`sticky top-0 z-50 w-full transition-all duration-300 ${scrolled ? 'pt-2 bg-white/80 backdrop-blur-xl border-b border-slate-200/60 shadow-md py-2.5' : 'pt-4 bg-transparent py-3'}`}>
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className={`flex items-center justify-between transition-all duration-300`}>
           <Link to="/" className="flex items-center gap-3 hover-lift" aria-label="Moeez Visa Consultants home">
-            <div className="flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-br from-[#0b132b] via-[#1c2541] to-[#0b132b] text-sm font-extrabold text-[#c6a87c] shadow-lg shadow-[#0b132b]/20 ring-1 ring-[#c6a87c]/30">M</div>
+            <div className="flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-br from-[#ffbf00] to-[#e6ab00] text-base font-black text-[#0b132b] shadow-md ring-2 ring-[#ffbf00]/40">M</div>
             <div>
-              <div className="display-heading text-2xl font-bold tracking-tight text-[#0b132b]">Moeez</div>
-              <div className="text-[9px] font-semibold uppercase tracking-[0.28em] text-[#c6a87c]">Visa Consultants</div>
+              <div className="font-heading text-xl font-bold tracking-tight text-[#0f172a]">Moeez</div>
+              <div className="text-[9px] font-bold uppercase tracking-[0.28em] text-[#ffbf00]">Visa Consultants</div>
             </div>
           </Link>
 
-          <nav className="hidden items-center gap-8 lg:flex">
+          <nav className="hidden items-center gap-7 lg:flex">
             {navItems.map((item) => (
               <NavLink
                 key={item.to}
                 to={item.to}
                 className={({ isActive }) =>
-                  `relative text-sm font-medium transition-all duration-200 ${isActive ? 'text-slate-900' : 'text-slate-600 hover:text-slate-900'}`
+                  `relative text-sm font-semibold transition-all duration-200 ${isActive ? 'text-[#0ea5e9]' : 'text-slate-700 hover:text-[#0ea5e9]'}`
                 }
               >
                 {({ isActive }) => (
                   <span className="relative pb-1">
                     {item.label}
-                    <span className={`absolute bottom-0 left-0 h-[2px] rounded-full bg-[#c6a87c] transition-all duration-300 ${isActive ? 'w-full' : 'w-0 group-hover:w-full'}`} />
+                    <span className={`absolute bottom-0 left-0 h-[2.5px] rounded-full bg-[#0ea5e9] transition-all duration-300 ${isActive ? 'w-full' : 'w-0 group-hover:w-full'}`} />
                   </span>
                 )}
               </NavLink>
@@ -55,7 +55,7 @@ export default function Navbar() {
           </nav>
 
           <div className="hidden items-center gap-3 lg:flex">
-            <Button variant="primary" size="sm" onClick={() => window.location.assign('/consultation')}>
+            <Button variant="gold" size="sm" onClick={() => window.location.assign('/consultation')}>
               Book Consultation
             </Button>
           </div>

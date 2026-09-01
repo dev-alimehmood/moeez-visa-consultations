@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=Manrope:wght@400;500;600;700;800&display=swap');
 @import 'tailwindcss';
 
 :root {
@@ -11,8 +11,8 @@
   --ink-soft: #3a4b66;
   --muted: #718096;
   --line: rgba(11, 19, 43, 0.08);
-  --gold: #c6a87c;
-  --gold-soft: #e8dbce;
+  --gold: #ffbf00;
+  --gold-soft: #fffae6;
   --brand-navy: #0b132b;
   --brand-navy-soft: #1c2541;
   --glass-bg: rgba(255, 255, 255, 0.65);
@@ -20,7 +20,7 @@
   --shadow-strong: 0 30px 60px rgba(11, 19, 43, 0.15);
   --shadow-soft: 0 20px 40px rgba(11, 19, 43, 0.08);
   --shadow-premium: 0 35px 80px rgba(11, 19, 43, 0.12);
-  font-family: 'Manrope', 'Segoe UI', sans-serif;
+  font-family: 'Plus Jakarta Sans', 'Manrope', 'Segoe UI', sans-serif;
   line-height: 1.6;
   font-weight: 400;
   color: var(--ink);
@@ -34,6 +34,23 @@
 
 html {
   scroll-behavior: smooth;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 35s linear infinite;
+}
+
+.marquee-container:hover .animate-marquee {
+  animation-play-state: paused !important;
 }
 
 body {
@@ -86,13 +103,17 @@ h3,
 h4,
 h5,
 h6 {
-  font-family: 'Manrope', 'Segoe UI', sans-serif;
-  letter-spacing: -0.04em;
+  font-family: 'Plus Jakarta Sans', 'Manrope', sans-serif;
+  letter-spacing: -0.03em;
 }
 
 .display-heading {
-  font-family: 'Cormorant Garamond', Georgia, serif;
-  letter-spacing: -0.02em;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  letter-spacing: -0.03em;
+}
+
+.font-serif-accent {
+  font-family: 'Playfair Display', Georgia, serif;
 }
 
 .glass-panel {

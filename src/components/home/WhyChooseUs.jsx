@@ -26,12 +26,12 @@ export default function WhyChooseUs() {
             <div
               key={title}
               data-reveal
-              className="premium-card hover-float group rounded-[30px] border border-[#c6a87c]/20 bg-white/70 p-8 shadow-[0_15px_40px_rgba(11,19,43,0.06)]"
+              className="premium-card hover-float group rounded-[30px] border border-sky-400/20 bg-white/70 p-8 shadow-[0_15px_40px_rgba(11,19,43,0.06)]"
             >
-              <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-[var(--gold-soft)] text-[var(--brand-navy)] ring-1 ring-[#c6a87c]/30 shadow-sm transition-transform duration-500 group-hover:scale-110 group-hover:-rotate-3 group-hover:bg-[#c6a87c] group-hover:text-white">
+              <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-sky-100 text-[#0ea5e9] ring-1 ring-sky-300/40 shadow-sm transition-transform duration-500 group-hover:scale-110 group-hover:-rotate-3 group-hover:bg-[#0ea5e9] group-hover:text-white">
                 <Icon className="h-6 w-6" />
               </div>
-              <h3 className="display-heading text-[clamp(1.7rem,2vw,2.2rem)] font-bold leading-tight tracking-[-0.04em] text-[#0b132b]">{title}</h3>
+              <h3 className="text-xl sm:text-2xl font-bold text-[#0b132b] tracking-tight">{title}</h3>
               <p className="mt-4 text-base leading-7 text-[#3a4b66]">{text}</p>
             </div>
           ))}

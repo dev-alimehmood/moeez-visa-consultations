@@ -24,7 +24,7 @@ export default function Contact() {
               </div>
               <div className="flex items-start gap-3">
                 <Phone className="mt-0.5 h-5 w-5 text-[#0f172a]" />
-                <span>+1 (555) 029-4821</span>
+                <span>+92 (306) 2666010</span>
               </div>
               <div className="flex items-start gap-3">
                 <Mail className="mt-0.5 h-5 w-5 text-[#0f172a]" />
@@ -36,7 +36,7 @@ export default function Contact() {
               </div>
             </div>
 
-            <a href="https://wa.me/15550294821" target="_blank" rel="noreferrer" className="mt-6 inline-flex items-center gap-2 rounded-full bg-[#25D366] px-4 py-2.5 text-sm font-semibold text-white hover:bg-[#1db954]">
+            <a href="https://wa.me/923062666010" target="_blank" rel="noreferrer" className="mt-6 inline-flex items-center gap-2 rounded-full bg-[#25D366] px-4 py-2.5 text-sm font-semibold text-white hover:bg-[#1db954]">
               <MessageSquareText className="h-4 w-4" /> WhatsApp us
             </a>
           </div>

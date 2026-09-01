@@ -18,6 +18,9 @@ import PrivacyPolicy from './pages/PrivacyPolicy'
 import Terms from './pages/Terms'
 import NotFound from './pages/NotFound'
 
+import WhatsAppWidget from './components/common/WhatsAppWidget'
+import ScrollToTop from './components/common/ScrollToTop'
+
 export default function App() {
   const location = useLocation()
 
@@ -69,6 +72,8 @@ export default function App() {
         </Routes>
       </main>
       <Footer />
+      <WhatsAppWidget />
+      <ScrollToTop />
     </div>
   )
 }

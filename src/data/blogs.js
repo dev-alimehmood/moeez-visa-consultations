@@ -2,62 +2,127 @@ export const blogs = [
   {
     id: 'uk-student-visa-guide',
     slug: 'uk-student-visa-guide',
-    title: 'UK Student Visa Guide: What to Expect in 2026',
+    title: 'UK Student Visa Guide: Essential Rules & Requirements for 2026',
     category: 'Study Visa',
-    excerpt: 'A practical overview of course selection, document preparation, and timelines for studying in the UK.',
+    readTime: '5 min read',
+    excerpt: 'A practical overview of CAS issuing, course selection, document preparation, and proof of funds for studying in the UK.',
     publishedAt: 'May 15, 2026',
-    image: 'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=900&q=80',
-    content: 'The UK remains a popular study destination, but applicants must prepare carefully for visa requirements, proof-of-funds rules, and academic acceptance. A strong application starts with choosing the right course and institution, then aligning your documents to the visa checklist. It is helpful to keep passport validity, financial statements, and offer letters organized early. A well-prepared file will make embassy review smoother and reduce avoidable delays.\n\nOur advice is to structure your process in phases: shortlist institutions, check the relevant visa route, gather key documents, and prepare for an interview if requested. A realistic timeline helps reduce stress and keeps your submission on track.',
+    image: 'https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=1200&q=80',
+    content: `The UK remains one of the top choices for global academic excellence. However, navigating CAS issuance, financial maintenance rules, and embassy timelines requires careful organization.
+
+A successful application begins with securing your unconditional offer letter and CAS statement from a licensed sponsor institution. You must ensure that your bank statements reflect the required maintenance funds for at least 28 consecutive days prior to filing.
+
+Key steps to keep on track:
+1. Verify CAS details and course start dates.
+2. Maintain official maintenance funds in an approved financial institution.
+3. Obtain valid TB test certificates and English proficiency evidence.
+4. Schedule your biometrics appointment and prepare for credibility interview questions.
+
+With structured guidance, you can submit a clear, compliant file that minimizes delays and maximizes your chances of a swift visa decision.`,
   },
   {
     id: 'canada-study-visa-requirements',
     slug: 'canada-study-visa-requirements',
-    title: 'Canada Study Visa Requirements: Key Documents to Prepare',
+    title: 'Canada Study Permit Checklist: Key Financials & Documents',
     category: 'Study Visa',
-    excerpt: 'Understand the main requirements and how to assemble a complete study visa file for Canada.',
+    readTime: '6 min read',
+    excerpt: 'Understand DLI acceptance, GIC financial requirements, and statement of purpose strategies for Canadian study permits.',
     publishedAt: 'April 02, 2026',
-    image: 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80',
-    content: 'Canadian study applications require consistent preparation and attention to financial documentation. Applicants commonly need to prove admission from an approved institution, maintain adequate funds, and provide academic records that match the program of study. It is also common to prepare for biometrics and possible interview requests. A complete set of documents shows the visa office that you understand your responsibilities as a student abroad.\n\nThe best approach is to collect records early, check for consistency, and confirm that your proofs align with the purpose of your travel. A small oversight in the file can create delays later in the process.',
+    image: 'https://images.unsplash.com/photo-1517935706615-2717063c2225?auto=format&fit=crop&w=1200&q=80',
+    content: `Applying for a Canadian Study Permit requires a transparent demonstration of academic intent and strong financial support.
+
+IRCC places significant emphasis on your Statement of Purpose (SOP) and financial proof. Applicants must demonstrate how their chosen program aligns with past education or career progression and why Canada is the logical choice.
+
+Essential documents checklist:
+- Letter of Acceptance (LOA) from a Designated Learning Institution (DLI).
+- Guaranteed Investment Certificate (GIC) or proof of funds.
+- Academic transcripts, diplomas, and standardized language scores (IELTS/PTE).
+- Clear explanation letter detailing your study goals and ties to your home country.
+
+Preparing a clean, organized document packet is key to a smooth review process by Canadian immigration officers.`,
   },
   {
     id: 'visa-interview-prep',
     slug: 'visa-interview-prep',
-    title: 'How to Prepare for a Visa Interview Without Stress',
+    title: 'Mastering Your Embassy Visa Interview: Expert Strategies',
     category: 'General',
-    excerpt: 'A calm, confident interview starts with preparation, clarity, and honest documentation.',
+    readTime: '4 min read',
+    excerpt: 'Actionable tips on building confidence, answering officer questions clearly, and presenting consistent documentation.',
     publishedAt: 'March 18, 2026',
-    image: 'https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=80',
-    content: 'Visa interviews can feel intimidating, but the goal is usually simple: confirm that your application is genuine, complete, and consistent. Rehearse your purpose of travel, your academic or employment goals, and your future plans after the trip. Practicing clear, honest answers reduces anxiety and makes your file more credible.\n\nBring the documents that are most relevant to your application, maintain a consistent timeline, and avoid giving contradictory statements. The strongest interviews are not dramatic — they are clear, organized, and well supported by evidence.',
+    image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=1200&q=80',
+    content: `Visa interviews can feel intimidating, but officers primarily want to confirm three things: your travel purpose is genuine, your documentation is accurate, and you intend to abide by visa conditions.
+
+The best preparation is clarity. Know your itinerary, university program, or business schedule thoroughly. Speak concisely and ensure your verbal answers match your submitted documents word-for-word.
+
+Pro-tips for interview success:
+- Keep answers direct, honest, and brief.
+- Carry organized original documents in labeled folders.
+- Clearly explain your financial backing and plans after travel.
+- Remain calm and courteous throughout the interview.
+
+Mock practice sessions beforehand can significantly boost your confidence and reduce interview day anxiety.`,
   },
   {
     id: 'common-visa-mistakes',
     slug: 'common-visa-mistakes',
-    title: 'Common Visa Application Mistakes and How to Avoid Them',
+    title: '5 Common Visa Application Errors & How to Avoid Rejection',
     category: 'General',
-    excerpt: 'Many avoidable issues come from rushed applications, inconsistent documents, or unclear travel purpose.',
+    readTime: '7 min read',
+    excerpt: 'Avoid document mismatches, unexplained bank transactions, and incomplete travel histories in your submission.',
     publishedAt: 'February 28, 2026',
-    image: 'https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=900&q=80',
-    content: 'The most frequent issues are duplicate information, mismatched dates, missing supporting documents, and unclear explanations of travel purpose. These mistakes often create avoidable delays even when the applicant is otherwise eligible. Review every document carefully before submission and ensure the file reflects a single, consistent story.\n\nOur recommendation is to build a structured checklist and verify the information against your passports, invitations, financial records, and supporting letters. The final application should be clear enough that a third party can understand your goals without confusion.',
+    image: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80',
+    content: `Even highly eligible applicants face visa refusals due to simple, avoidable errors during filing.
+
+Most refusals stem from inconsistent information across forms, sudden unexplained large deposits in bank accounts, or failure to demonstrate strong ties to the home country.
+
+Common pitfalls to avoid:
+1. Inconsistent travel dates between flight bookings and visa application forms.
+2. Unexplained lump-sum deposits in financial statements without proof of source.
+3. Submitting illegible scans or uncertified translations of official documents.
+4. Omitting prior visa refusals from any country. Always be 100% transparent.
+
+Audit your file thoroughly before submission to ensure every document supports a single, cohesive narrative.`,
   },
   {
     id: 'visit-visa-documents',
     slug: 'visit-visa-documents',
-    title: 'Documents Required for a Visit Visa: Checklist for Travelers',
+    title: 'Complete Visit & Tourist Visa Checklist for Hassle-Free Travel',
     category: 'Visit Visa',
-    excerpt: 'Keep your travel file organized with the documents most immigration offices usually want to see.',
+    readTime: '5 min read',
+    excerpt: 'How to prepare bank statements, hotel reservations, cover letters, and proof of ties for tourist visa approval.',
     publishedAt: 'January 09, 2026',
-    image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80',
-    content: 'Visit visa applications usually require proof of identity, return travel plans, funds, and a valid explanation for the trip. Depending on the destination, the office may ask for accommodation confirmation, employer sponsorship, or family invitation details. A tidy file improves confidence in the review process and helps show that the trip is brief, genuine, and manageable.\n\nApplicants should also be prepared for additional questions related to ties to the home country, background, or travel history. Clear documentation gives the officer the evidence needed to assess the purpose of the trip fairly.',
+    image: 'https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80',
+    content: `Planning an international vacation or family visit requires a clear, audit-ready tourist visa file.
+
+Embassy officers evaluate whether you have sufficient funds to cover your stay and strong personal or professional reasons to return home after your visit.
+
+What to include in your tourist file:
+- Valid passport with at least 6 months validity.
+- 6 months of active bank statements showing steady financial history.
+- Employment leave letter, business registration, or property records proving ties.
+- Confirmed hotel bookings and day-by-day travel itinerary.
+
+A well-structured cover letter summarizing your itinerary and ties helps immigration officers process your file efficiently.`,
   },
   {
     id: 'work-visa-strategy',
     slug: 'work-visa-strategy',
-    title: 'Building a Strong Work Visa Strategy Before You Apply',
+    title: 'Navigating Skilled Work Permits & Employer Sponsorship in 2026',
     category: 'Work Visa',
-    excerpt: 'A successful work visa process usually begins with understanding the right route, not simply filing early.',
+    readTime: '6 min read',
+    excerpt: 'Key advice on points-based work visas, employer sponsorship compliance, and skilled migration pathways.',
     publishedAt: 'December 12, 2025',
-    image: 'https://images.unsplash.com/photo-1556157382-97eda2d62296?auto=format&fit=crop&w=900&q=80',
-    content: 'A strong visa strategy starts with a realistic route assessment. That means reviewing your profession, relevant experience, current market demand, and the visa categories available to you. Many applicants underestimate how much a clear employer or skills narrative matters to a decision-making office.\n\nDocument consistency, job evidence, and employer support can have a major impact on the overall strength of the file. Planning matters as much as the final submission, especially when the route is skills-based or employer-sponsored.',
+    image: 'https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1200&q=80',
+    content: `Global job markets are actively recruiting skilled international talent, but work visa regulations require strict legal compliance.
+
+Whether you are applying for a UK Skilled Worker Visa, a Canadian Work Permit, or a European EU Blue Card, aligning your job offer details with national skill shortage lists is critical.
+
+Key work visa components:
+- Official employer sponsorship letter or LMIA/COS certificate.
+- Skill assessment evaluations matching job code criteria.
+- Verified educational credentials (ECA) and background checks.
+
+Working closely with immigration consultants ensures that both employer documentation and personal filings meet current policy standards.`,
   },
 ]
 
