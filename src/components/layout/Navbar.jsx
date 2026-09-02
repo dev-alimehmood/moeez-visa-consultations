@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { Link, NavLink } from 'react-router-dom'
+import { Link, NavLink, useLocation } from 'react-router-dom'
 import { Menu, X, ArrowRight } from 'lucide-react'
 import Button from '../common/Button'
 
@@ -16,6 +16,9 @@ const navItems = [
 export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
+  const location = useLocation()
+
+  const isHomePage = location.pathname === '/'
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 20)
@@ -23,8 +26,16 @@ export default function Navbar() {
     return () => window.removeEventListener('scroll', handleScroll)
   }, [])
 
+  const headerClass = isHomePage
+    ? 'relative z-50 w-full bg-white border-b border-slate-200/80 py-3 sm:py-4 transition-all duration-300'
+    : `sticky top-0 z-50 w-full transition-all duration-300 ${
+        scrolled
+          ? 'pt-2 bg-white border-b border-slate-200 shadow-md py-2.5'
+          : 'pt-4 bg-white border-b border-slate-200/60 py-3'
+      }`
+
   return (
-    <header className={`sticky top-0 z-50 w-full transition-all duration-300 ${scrolled ? 'pt-2 bg-white/80 backdrop-blur-xl border-b border-slate-200/60 shadow-md py-2.5' : 'pt-4 bg-transparent py-3'}`}>
+    <header className={headerClass}>
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className={`flex items-center justify-between transition-all duration-300`}>
           <Link to="/" className="flex items-center gap-3 hover-lift" aria-label="Moeez Visa Consultants home">

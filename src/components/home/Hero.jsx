@@ -54,17 +54,7 @@ export default function Hero() {
               </Link>
             </div>
 
-            {/* Trust Badges Bar */}
-            <div className="mt-10 pt-6 border-t border-slate-200/70 grid grid-cols-2 gap-3 sm:flex sm:flex-wrap sm:gap-6 text-slate-700">
-              {trustHighlights.map(({ icon: Icon, label }) => (
-                <div key={label} className="flex items-center gap-2 text-xs sm:text-sm font-semibold">
-                  <div className="flex h-6 w-6 items-center justify-center rounded-full bg-sky-100 text-[#0ea5e9] shrink-0">
-                    <Icon className="h-3.5 w-3.5 stroke-[2.5]" />
-                  </div>
-                  <span>{label}</span>
-                </div>
-              ))}
-            </div>
+            
           </div>
 
           {/* Right Column: Interactive 3D Model */}

@@ -22,7 +22,7 @@ export default function CountryCard({ country }) {
 
         {/* Floating Badges */}
         <div className="absolute top-3.5 left-3.5 right-3.5 flex items-center justify-between pointer-events-none">
-          <span className="inline-flex items-center gap-1 rounded-full bg-white/95 backdrop-blur-md px-2.5 py-0.5 text-[9px] font-bold uppercase tracking-wider text-[#0ea5e9] shadow-md border border-white/60">
+          <span className="inline-flex items-center gap-1 rounded-full bg-white px-2.5 py-0.5 text-[9px] font-bold uppercase tracking-wider text-[#0ea5e9] shadow-md border border-slate-200">
             <Compass className="h-3 w-3 stroke-[2.5]" /> Top Destination
           </span>
           <span className="inline-flex items-center gap-1 rounded-full bg-emerald-500/90 backdrop-blur-md px-2.5 py-0.5 text-[9px] font-bold uppercase tracking-wider text-white shadow-md">
@@ -96,7 +96,7 @@ export function HorizontalCountryCard({ country, reverse = false }) {
 
         {/* Floating Top Badge */}
         <div className="absolute top-3.5 left-3.5 pointer-events-none">
-          <span className="inline-flex items-center gap-1 rounded-full bg-white/95 backdrop-blur-md px-2.5 py-0.5 text-[9px] font-bold uppercase tracking-wider text-[#0ea5e9] shadow-md border border-white/60">
+          <span className="inline-flex items-center gap-1 rounded-full bg-white px-2.5 py-0.5 text-[9px] font-bold uppercase tracking-wider text-[#0ea5e9] shadow-md border border-slate-200">
             <Compass className="h-3 w-3 stroke-[2.5]" /> Popular Route
           </span>
         </div>

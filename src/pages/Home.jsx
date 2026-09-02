@@ -5,6 +5,7 @@ import WhyChooseUs from '../components/home/WhyChooseUs'
 import Process from '../components/home/Process'
 import Testimonials from '../components/home/Testimonials'
 import FAQPreview from '../components/home/FAQPreview'
+import DeveloperTeam from '../components/common/DeveloperTeam'
 import CTASection from '../components/home/CTASection'
 
 export default function Home() {

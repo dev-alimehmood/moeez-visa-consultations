@@ -2,6 +2,7 @@ import { BarChart3, BriefcaseBusiness, Globe2, ShieldCheck, Target, Users } from
 import Breadcrumb from '../components/common/Breadcrumb'
 import Container from '../components/common/Container'
 import SectionHeading from '../components/common/SectionHeading'
+import DeveloperTeam from '../components/common/DeveloperTeam'
 
 const values = [
   { icon: Target, title: 'Mission', text: 'To make migration planning clearer, more humane, and more focused on long-term goals.' },
@@ -30,7 +31,7 @@ export default function About() {
       <SectionHeading
         eyebrow="About us"
         title="We help people move forward with confidence and clarity"
-        description="Moeez Visa Consultants is a fictional consultancy built to provide modern, reliable immigration guidance for students, professionals, families, and travellers."
+        description="Moeez Visa Consultants provides modern, reliable immigration guidance for students, professionals, families, and travellers."
       />
 
       <div className="mt-12 grid gap-8 lg:grid-cols-[1.2fr_0.8fr]">
@@ -39,7 +40,7 @@ export default function About() {
             We support clients who want professional guidance for study destinations, work permits, family migration, and long-term relocation planning. Our aim is to simplify a complex process by making the information practical, realistic, and easy to navigate.
           </p>
           <p className="mt-5 text-lg leading-8 text-slate-600">
-            Each case is approached with careful review, strong documentation standards, and a focus on individual goals. These examples are fictional demo materials used for frontend demonstration purposes.
+            Each case is approached with careful review, strong documentation standards, and a focus on individual goals.
           </p>
         </div>
         <div className="overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm">
@@ -80,10 +81,15 @@ export default function About() {
         </div>
       </div>
 
+      {/* Developer Team Section */}
+      <div className="mt-20">
+        <DeveloperTeam />
+      </div>
+
       <div className="mt-20 rounded-4xl bg-[#0f172a] p-8 text-white md:p-12">
-        <div className="flex items-center gap-3 text-[#d4af37]">
+        <div className="flex items-center gap-3 text-[#ffbf00]">
           <BarChart3 className="h-5 w-5" />
-          <span className="text-sm font-semibold uppercase tracking-[0.22em]">Demo statistics</span>
+          <span className="text-sm font-semibold uppercase tracking-[0.22em]">Agency Statistics</span>
         </div>
         <div className="mt-8 grid gap-6 sm:grid-cols-2 xl:grid-cols-4">
           {stats.map(({ value, label }) => (

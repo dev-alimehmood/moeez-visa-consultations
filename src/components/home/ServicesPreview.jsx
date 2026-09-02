@@ -303,15 +303,15 @@ function CardTrack({ index, service, scrollYProgress }) {
   })
 
   const top = useTransform(localP, (v) => {
-    if (v < 0) return index === 0 ? '12vh' : '48vh'
+    if (v < 0) return index === 0 ? '10vh' : '45vh'
     if (v <= 0.5) {
-      if (index === 0) return '12vh'
+      if (index === 0) return '10vh'
       const p = v / 0.5
-      return `${48 - p * 36}vh`
+      return `${45 - p * 35}vh`
     }
     if (v <= 1.0) {
       const p = (v - 0.5) / 0.5
-      return `${12 - p * 12}vh`
+      return `${10 - p * 10}vh`
     }
     return '0px'
   })
@@ -326,15 +326,15 @@ function CardTrack({ index, service, scrollYProgress }) {
     return '50%'
   })
 
-  /* Height set for rich imagery */
+  /* Height set for rich imagery & crisp text visibility */
   const height = useTransform(localP, (v) => {
-    if (v < 0) return index === 0 ? '65vh' : '48vh'
+    if (v < 0) return index === 0 ? '58vh' : '42vh'
     if (v <= 0.5) {
-      if (index === 0) return '65vh'
+      if (index === 0) return '58vh'
       const p = v / 0.5
-      return `${48 + p * 17}vh`
+      return `${42 + p * 16}vh`
     }
-    return '65vh'
+    return '58vh'
   })
 
   const opacity = useTransform(localP, (v) => {
@@ -384,7 +384,7 @@ function CardTrack({ index, service, scrollYProgress }) {
         </div>
         <motion.div
           style={{ opacity: textOpacity }}
-          className="absolute top-full mt-5 left-0 w-full flex flex-col items-center"
+          className="absolute top-full mt-3.5 left-0 w-full flex flex-col items-center px-4"
         >
           {/* Title */}
           <h3 className="text-neutral-200 mb-3 font-black text-3xl xl:text-4xl tracking-tight text-center w-full">
